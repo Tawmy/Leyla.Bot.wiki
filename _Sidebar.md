@@ -1,0 +1,5 @@
+- [Server Configuration](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Server-Configuration)
+  - [Roles](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Server-Configuration:-Roles)
+  - Channels
+  - Spam
+  - Raid
