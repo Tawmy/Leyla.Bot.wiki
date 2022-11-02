@@ -21,6 +21,8 @@ Get information about the given manga from AniList.
 
 **Visible to:** Everyone
 
+![](https://leyla-labs.github.io/Leyla.Bot.Resources/wiki/gif/anilist_manga.gif)
+
 ## Character
 Get information about the given character from AniList.
 
@@ -29,6 +31,8 @@ Get information about the given character from AniList.
 **Example:** `/anilist character: Aisaka Taiga`
 
 **Visible to:** Everyone
+
+![](https://leyla-labs.github.io/Leyla.Bot.Resources/wiki/gif/anilist_character.gif)
 
 ***
 
