@@ -7,11 +7,11 @@ Various roles, some required for bot operation.
 Various channels, some required for bot operation.
 
 ### Spam
-⚠ _This category is only visible if `Leyla Spam` is part of your server._
-
 All settings regarding anti-spam.
 
-### Raid
-⚠ _This category is only visible if `Leyla Spam` is part of your server._
+ℹ️ _This category is only visible if `Leyla Spam` is part of your server._
 
+### Raid
 All settings regarding anti-raid.
+
+ℹ️ _This category is only visible if `Leyla Spam` is part of your server._
