@@ -9,3 +9,4 @@
   - Channels
   - Spam
   - Raid
+- [Self-hosting](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Self-hosting)
