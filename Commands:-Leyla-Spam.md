@@ -37,6 +37,8 @@ Bans all members from the most recent raid. **USE WITH CAUTION!** This is intend
 
 **Visible to:** Everyone
 
+***
+
 # Silence
 Extension of Leylas' silence functionality.
 
