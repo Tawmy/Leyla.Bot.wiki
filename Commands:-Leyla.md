@@ -10,6 +10,8 @@ Get information about the given anime from AniList.
 
 **Visible to:** Everyone
 
+![](https://leyla-labs.github.io/Leyla.Bot.Resources/wiki/gif/anilist_anime.gif)
+
 ## Manga
 Get information about the given manga from AniList.
 
