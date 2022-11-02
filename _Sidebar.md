@@ -2,6 +2,8 @@
 - [Modules](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Modules)
 - [Commands](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Commands)
   - [Leyla](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Commands:-Leyla)
+  - Leyla Logs
+  - [Leyla Spam](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Commands:-Leyla-Spam)
 - [Server Configuration](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Server-Configuration)
   - [Roles](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Server-Configuration:-Roles)
   - Channels
