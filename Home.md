@@ -4,7 +4,7 @@ Welcome to the Leyla.Bot wiki!
 Did you realise that bots using text commands need to read every single message sent? This has various implications:
 * A bot using text commands needs to read everything people write to even know whether a message is a command.
 * Said bot needs to be able to read messages in every single channel you want to use it in.
-* You need to be able to fully trust the bot developer(s) to not process your data. Especially if your bot is closed source, who says they do not save your messages in a database?
+* You need to be able to fully trust the bot developer(s) to not process your data. Especially if your bot is closed source, who says they do not save your messages in a database, or use the bot to read along?
 
 When I created Leyla, I wanted privacy built-in, by design. By using exclusively slash commands, the bot has these advantages:
 * It does not read your messages. It can't, and it has no need to. By sending a slash command, Leyla gets only the information it needs in that very moment.
