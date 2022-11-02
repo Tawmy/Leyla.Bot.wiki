@@ -18,7 +18,7 @@ Of course, this is only one way to handle the silence role, but in my experience
 # Raid Role
 Leyla will give this role to anyone caught by its anti-raid functions. Please make sure to set its permissions according to your needs.
 
-You **can** set this to be the same role as the `Silence Role`. If you do, the silence and raid channel (TODO link to channels) should also be pointing towards the same. **Do not** use two different channels and give the silence and raid roles access to both, this is bad practice! Either have them entirely separated or entirely merged.
+You **can** set this to be the same role as the `Silence Role`. If you do, the silence and raid channel (TODO link to channels) should also be pointing towards the same. **Do not** use two different channels and give the silence and raid roles access to both, this is bad! Either have them entirely separated or entirely merged.
 
 ### Why should I separate my raid and silence roles? // TODO move to channel configuration page
 Imagine you have a notorious server member your team decided to silence for a week. Through the `Silence Role`, they will only be able to access the `Silence Channel`. If a raid happens on day 4, all the members of the raid will be thrown into the `Silence Channel` along that one silenced member. The raid members will be able to see your communication with the silenced member while the silenced member will see the entire raid going down.
