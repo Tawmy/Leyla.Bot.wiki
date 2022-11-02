@@ -20,7 +20,7 @@ Syntax: `/commandlogs recent n: number`
 
 Examples: `/commandlogs recent` `/commandlogs recent n: 20`
 
-# User
+## User
 Syntax: `/commandlogs user: User`
 
 Example: `/commandlogs Tawmy`
