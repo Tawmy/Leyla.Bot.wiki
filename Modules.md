@@ -14,6 +14,8 @@ This is Leyla, the main instance of the bot. It needs to be on your server to fu
 * Embed Links
   * Only required for your private moderator channel(s). In public channels, you can deny this permission. // TODO check if true
 
+Leyla will ask for these permissions automatically when you add her to your server. These are just for reference.
+
 # Leyla Logs
 This module is only for logging purposes. It has no commands, and its configuration is done through the main `Leyla` module.
 
@@ -27,6 +29,8 @@ This module is only for logging purposes. It has no commands, and its configurat
 
 This list is currently incomplete as the module is as well.
 
+Leyla will ask for these permissions automatically when you add her to your server. These are just for reference.
+
 # Leyla Spam
 This module is for both anti-spam and anti-raid functions. It adds various commands, and its configuration is done through the main `Leyla` module.
 
@@ -35,3 +39,5 @@ This module is for both anti-spam and anti-raid functions. It adds various comma
 
 ### Optional Permissions
 * // TODO
+
+Leyla will ask for these permissions automatically when you add her to your server. These are just for reference.
