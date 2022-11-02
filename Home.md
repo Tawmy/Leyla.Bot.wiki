@@ -1,5 +1,7 @@
 Welcome to the Leyla.Bot wiki!
 
+This wiki is a heavy work in progress, entire changes will be changing rapidly.
+
 # Privacy First
 Did you realise that bots using text commands need to read every single message sent? This has various implications:
 * A bot using text commands needs to read everything people write to even know whether a message is a command.
