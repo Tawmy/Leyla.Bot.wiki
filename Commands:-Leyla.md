@@ -211,7 +211,7 @@ Manage the given self-assign menu. You will be able to set the menus' roles usin
 
 **Visible to:** Just you
 
-## Manage
+## Delete
 Delete the given self-assign menu.
 
 **Syntax:** `/menu delete title: text`
@@ -220,7 +220,7 @@ Delete the given self-assign menu.
 
 **Visible to:** Just you
 
-## Manage
+## Post
 Posts a self-assign menu in the given channel.
 
 **Syntax:** `/menu post title: text channel: Channel`
