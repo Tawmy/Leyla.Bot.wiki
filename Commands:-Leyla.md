@@ -46,7 +46,7 @@ Shows recent user logs from all users.
 
 **Examples:** `/commandlogs recent` `/commandlogs recent n: 20`
 
-**Visible to:** Everyone
+**Visible to:** Just you
 
 ## User
 Shows ten most recent logs for given user.
@@ -55,7 +55,7 @@ Shows ten most recent logs for given user.
 
 **Example:** `/commandlogs Tawmy`
 
-**Visible to:** Everyone
+**Visible to:** Just you
 
 ***
 
