@@ -2,7 +2,7 @@ Welcome to the Leyla.Bot wiki!
 
 # Privacy First
 Did you realise that bots using text commands need to read every single message sent? This has various implications:
-* A bot using text commands needs to read everything people write to even know they are a command in the first place.
+* A bot using text commands needs to read everything people write to even know whether a message is a command.
 * Said bot needs to be able to read messages in every single channel you want to use it in.
 * You need to be able to fully trust the bot developer(s) to not process your data. Especially if your bot is closed source, who says they do not save your messages in a database?
 
