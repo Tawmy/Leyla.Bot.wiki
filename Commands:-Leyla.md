@@ -4,29 +4,29 @@ Get various data from AniList.
 ## Anime
 Get information about the given anime from AniList.
 
-Syntax: `/anilist anime: text`
+**Syntax:** `/anilist anime: text`
 
-Example: `/anilist anime: Toradora`
+**Example:** `/anilist anime: Toradora`
 
-Visible to: Everyone
+**Visible to:** Everyone
 
 ## Manga
 Get information about the given manga from AniList.
 
-Syntax: `/anilist manga: text`
+**Syntax:** `/anilist manga: text`
 
-Example: `/anilist manga: Toradora`
+**Example:** `/anilist manga: Toradora`
 
-Visible to: Everyone
+**Visible to:** Everyone
 
 ## Character
 Get information about the given character from AniList.
 
-Syntax: `/anilist character: text`
+**Syntax:** `/anilist character: text`
 
-Example: `/anilist character: Aisaka Taiga`
+**Example:** `/anilist character: Aisaka Taiga`
 
-Visible to: Everyone
+**Visible to:** Everyone
 
 ***
 
@@ -36,31 +36,31 @@ Leyla records all command calls. This helps both moderators and myself with trou
 ## Recent
 Shows recent user logs from all users.
 
-Syntax: `/commandlogs recent n: number`
+**Syntax:** `/commandlogs recent n: number`
 
-Examples: `/commandlogs recent` `/commandlogs recent n: 20`
+**Examples:** `/commandlogs recent` `/commandlogs recent n: 20`
 
-Visible to: Everyone
+**Visible to:** Everyone
 
 ## User
 Shows ten most recent logs for given user.
 
-Syntax: `/commandlogs user: User`
+**Syntax:** `/commandlogs user: User`
 
-Example: `/commandlogs Tawmy`
+**Example:** `/commandlogs Tawmy`
 
-Visible to: Everyone
+**Visible to:** Everyone
 
 ***
 
 # Configuration
 Configure bot settings.
 
-Syntax: `/configure`
+**Syntax:** `/configure`
 
-Example: `/configure`
+**Example:** `/configure`
 
-Visible to: Just you
+**Visible to:** Just you
 
 ***
 
@@ -72,25 +72,25 @@ User Context Menu
 
 // TODO
 
-Visible to: Everyone
+**Visible to:** Everyone
 
 ## Silence
 Silences the given member using the [Silence Role](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Server-Configuration:-Roles#silence-role).
 
-Syntax: `/silence member: Member`
+**Syntax:** `/silence member: Member`
 
-Example: `/silence member: Tawmy`
+**Example:** `/silence member: Tawmy`
 
-Visible to: Everyone
+**Visible to:** Everyone
 
 ## Unsilence
 Unsilences the given user by removing the [Silence Role](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Server-Configuration:-Roles#silence-role).
 
-Syntax: `/unsilence member: Member`
+**Syntax:** `/unsilence member: Member`
 
-Example: `/unsilence member: Tawmy`
+**Example:** `/unsilence member: Tawmy`
 
-Visible to: Everyone
+**Visible to:** Everyone
 
 ***
 
@@ -100,35 +100,35 @@ Quote members to have the memory last forever.
 ## Show
 Shows a specific quote.
 
-Syntax: `/quote show user: User n: long`
+**Syntax:** `/quote show user: User n: long`
 
-Example: `/quote show user: Tawmy n: 8`
+**Example:** `/quote show user: Tawmy n: 8`
 
-Visible to: Everyone
+**Visible to:** Everyone
 
 ## List
 Lists all quotes from given user.
 
-Syntax: `/quote list user: User`
+**Syntax:** `/quote list user: User`
 
-Example: `/quote list user: Tawmy`
+**Example:** `/quote list user: Tawmy`
 
-Visible to: Just you
+**Visible to:** Just you
 
 ## Random
 Shows a random quote.
 
-Syntax: `/quote random`
+**Syntax:** `/quote random`
 
-Example: `/quote random`
+**Example:** `/quote random`
 
-Visible to: Everyone
+**Visible to:** Everyone
 
 ## Search
 Search through all quotes containing query.
 
-Syntax: `/quote search query: text`
+**Syntax:** `/quote search query: text`
 
-Example: `/quote search query: look at all those chickens`
+**Example:** `/quote search query: look at all those chickens`
 
-Visible to: Everyone
+**Visible to:** Everyone
