@@ -1,5 +1,3 @@
-# Server Configuration
-
 Any person with the `Moderator` role can use the `/configure` command. This command will return a list of configuration categories:
 
 ## [Roles](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Server-Configuration:-Roles)
