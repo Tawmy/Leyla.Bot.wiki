@@ -4,9 +4,9 @@ Get various data from AniList.
 ## Anime
 Get information about the given anime from AniList.
 
-**Syntax:** `/anilist anime: text`
+**Syntax:** `/anilist anime title: text`
 
-**Example:** `/anilist anime: Toradora`
+**Example:** `/anilist anime title: Toradora`
 
 **Visible to:** Everyone
 
@@ -15,9 +15,9 @@ Get information about the given anime from AniList.
 ## Manga
 Get information about the given manga from AniList.
 
-**Syntax:** `/anilist manga: text`
+**Syntax:** `/anilist manga title: text`
 
-**Example:** `/anilist manga: Toradora`
+**Example:** `/anilist manga title: Toradora`
 
 **Visible to:** Everyone
 
@@ -26,9 +26,9 @@ Get information about the given manga from AniList.
 ## Character
 Get information about the given character from AniList.
 
-**Syntax:** `/anilist character: text`
+**Syntax:** `/anilist character name: text`
 
-**Example:** `/anilist character: Aisaka Taiga`
+**Example:** `/anilist character name: Aisaka Taiga`
 
 **Visible to:** Everyone
 
