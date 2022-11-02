@@ -228,3 +228,7 @@ Posts a self-assign menu in the given channel.
 **Example:** `/menu post title: Event Roles channel: #get-your-roles`
 
 **Visible to:** Everyone
+
+***
+
+// TODO remaining commands
