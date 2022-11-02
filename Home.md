@@ -1,6 +1,6 @@
 Welcome to the Leyla.Bot wiki!
 
-This wiki is a heavy work in progress, entire pages will be changing rapidly.
+**This wiki is a heavy work in progress, entire pages will be changing rapidly.**
 
 # Privacy First
 Did you realise that bots using text commands need to read every single message sent? This has various implications:
