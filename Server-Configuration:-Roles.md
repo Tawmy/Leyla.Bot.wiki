@@ -4,7 +4,7 @@ Common role for all moderators. Users with this role will have control over mode
 ⚠ _This role is required for bot operation._
 
 # Verification Role
-If you have a role for verified members, assign it here. // TODO more details
+If you have a verification system set up, you can set the verification role here. You will then be able to verify members simply by right clicking them in chat. // TODO more details
 
 # Silence Role
 Leyla will give this role to anyone caught by its anti-spam functions. Please make sure to set its permissions according to your needs.
