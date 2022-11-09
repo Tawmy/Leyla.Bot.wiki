@@ -32,9 +32,9 @@ How much pressure decays every second. This absolutely must be higher than 0, ot
 Whether all messages involved in triggering Leyla's anti-spam for a user should be deleted.
 
 # Silence Message
-When Leyla's anti-spam triggers and silences a user, it can optionally mention the user with a message in the [Silence Channel](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Server-Configuration:-Channel#silence-channel). You can set that message here. Leyla will not send a message if this value is empty.
+When Leyla's anti-spam triggers and silences a user, it can optionally mention the user with a message in the [Silence Channel](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Server-Configuration:-Channels#silence-channel). You can set that message here. Leyla will not send a message if this value is empty.
 
 # Timeout
-If you do not use s [Silence Channel](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Server-Configuration:-Channel#silence-channel) and [Silence Role](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Server-Configuration:-Roles#silence-role), you can alternatively have Leyla use Discord's built-in timeout feature. Do **not** use both systems at the same time.
+If you do not use s [Silence Channel](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Server-Configuration:-Channels#silence-channel) and [Silence Role](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Server-Configuration:-Roles#silence-role), you can alternatively have Leyla use Discord's built-in timeout feature. Do **not** use both systems at the same time.
 
 // TODO add default values and "examples" to value descriptions
