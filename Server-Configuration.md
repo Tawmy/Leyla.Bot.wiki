@@ -3,7 +3,7 @@ Any person with the `Moderator` role can use the `/configure` command. This comm
 ## [Roles](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Server-Configuration:-Roles)
 Various roles, some required for bot operation.
 
-## Channels
+## [Channels](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Server-Configuration:-Channels)
 Various channels, some required for bot operation.
 
 ## Spam
