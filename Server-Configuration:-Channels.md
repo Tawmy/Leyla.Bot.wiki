@@ -25,3 +25,5 @@ Members with the [Raid Role](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Server
 Imagine you have a notorious server member your team decided to silence for a week. Through the `Silence Role`, they will only be able to access the `Silence Channel`. If a raid happens on day 4, all the members of the raid will be thrown into the `Silence Channel` along that one silenced member. The raid members will be able to see your communication with the silenced member while the silenced member will see the entire raid going down.
 
 You **can** get away with not having this separated if your server is small. For good practice I recommend separating them from the very beginning.
+
+ℹ️ _This channel is only visible if `Leyla Spam` is part of your server._
