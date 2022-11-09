@@ -31,7 +31,7 @@ This list is currently incomplete as the module is as well.
 
 Leyla will ask for these permissions automatically when you add her to your server. These are just for reference.
 
-# Leyla Spam
+# [Leyla Spam](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Module:-Raid)
 This module is for both anti-spam and anti-raid functions. It adds various commands, and its configuration is done through the main `Leyla` module.
 
 ### Required Permissions
