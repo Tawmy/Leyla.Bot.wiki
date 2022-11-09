@@ -8,5 +8,5 @@
   - [Roles](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Server-Configuration:-Roles)
   - [Channels](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Server-Configuration:-Channels)
   - [Spam](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Server-Configuration:-Spam)
-  - Raid
+  - [Raid](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Server-Configuration:-Raid)
 - [Self-hosting](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Self-hosting)
