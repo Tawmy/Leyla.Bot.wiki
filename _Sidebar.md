@@ -6,7 +6,7 @@
   - [Leyla Spam](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Commands:-Leyla-Spam)
 - [Server Configuration](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Server-Configuration)
   - [Roles](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Server-Configuration:-Roles)
-  - Channels
+  - [Channels](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Server-Configuration:-Channels)
   - Spam
   - Raid
 - [Self-hosting](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Self-hosting)
