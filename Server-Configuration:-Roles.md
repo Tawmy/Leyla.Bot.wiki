@@ -18,4 +18,6 @@ Of course, this is only one way to handle the silence role, but in my experience
 # Raid Role
 Leyla will give this role to anyone caught by its anti-raid functions. Please make sure to set its permissions according to your needs.
 
+You **can** set this to be the same role as the `Silence Role`. If you do, the silence and raid channel (TODO link to channels) should also be pointing towards the same. **Do not** use two different channels and give the silence and raid roles access to both, this is bad! Either have them entirely separated or entirely merged.
+
 ℹ️ _This role is only visible if `Leyla Spam` is part of your server._
