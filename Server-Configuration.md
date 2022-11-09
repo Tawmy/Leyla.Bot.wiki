@@ -6,7 +6,7 @@ Various roles, some required for bot operation.
 ## [Channels](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Server-Configuration:-Channels)
 Various channels, some required for bot operation.
 
-## Spam
+## [Spam](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Server-Configuration:-Spam)
 All settings regarding anti-spam.
 
 ℹ️ _This category is only visible if `Leyla Spam` is part of your server._
