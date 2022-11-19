@@ -82,5 +82,3 @@ When Leyla's anti-spam triggers and silences a user, it can optionally mention t
 If you do not use s [Silence Channel](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Server-Configuration:-Channels#silence-channel) and [Silence Role](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Server-Configuration:-Roles#silence-role), you can alternatively have Leyla use Discord's built-in timeout feature. Do **not** use both systems at the same time.
 
 **Default value:** None (timeout will not be used)
-
-// TODO add default values and "examples" to value descriptions
