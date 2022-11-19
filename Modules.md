@@ -3,7 +3,7 @@ Leyla is split into three modules.
 ### Why?
 As explained by [Privacy First](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Server-Configuration:-Roles), Leyla is built on the principle of requesting only the most minimal permissions it needs to operate. Since functions like logs, anti-spam, and anti-raid need lots of permissions and are not at all required by all servers, I have split them into modules.
 
-# Leyla
+# [Leyla](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Module:-Leyla)
 This is Leyla, the main instance of the bot. It needs to be on your server to function, even if you only need one of the other modules. The vast majority of functionality will be available with just this module.
 
 ### Required Permissions
