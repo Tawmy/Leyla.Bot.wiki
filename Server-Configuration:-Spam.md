@@ -50,7 +50,7 @@ Additional pressure if message is the same as the member's last one.
 
 **Default value:** 10
 
-**Formula:** Base Pressure
+**Formula:** `Base Pressure`
 
 **Result:** Repeated messages generate twice the base pressure.
 
