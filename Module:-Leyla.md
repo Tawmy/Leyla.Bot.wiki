@@ -20,15 +20,25 @@ Did you know that the critically acclaimed MMORPG Final Fantasy XIV has a free t
 
 # Submodule: Moderation
 
-While certain moderation features are part of [Leyla Logs](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Modules#leyla-logs) and [Leyla Spam](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Modules#leyla-spam), Leyla itself offers a set of commands to help your team as well. Silencing and unsilencing is part of Leyla, allowing you to set up a separate channel to communicate with silenced members. If your server uses verification, you can simply right click a user and verify them without even having to type in a command in the first place. You can find the commands [here](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Commands:-Leyla#moderation).
+While certain moderation features are part of [Leyla Logs](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Modules#leyla-logs) and [Leyla Spam](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Modules#leyla-spam), Leyla itself offers a set of commands to help your team as well.
+
+Silencing and unsilencing is part of Leyla, allowing you to set up a separate channel to communicate with silenced members. If your server uses verification, you can simply right click a user and verify them without even having to type in a command in the first place. You can find the commands [here](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Commands:-Leyla#moderation).
 
 # Submodule: Quotes
 
-Leyla offers an expansive quote system that is designed to help you keep an overview over everyone's quotes and get to them easily. Moderators can simply right click a message to add them as a quote. Quote management like editing and deletion is included. Everyone on the server can search for quotes or list a specific user's list of quotes. Both of these commands are only visible to yourself, so if you are partaking in a conversation and are looking for a specific quote, there is no need to switch to a different channel to find it. Alternatively, you can request a random quote. You can find the commands [here](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Commands:-Leyla#quotes)
+Leyla offers an expansive quote system that is designed to help you keep an overview over everyone's quotes and get to them easily.
+
+Moderators can simply right click a message to add them as a quote. Quote management like editing and deletion is included.
+
+Everyone on the server can search for quotes or list a specific user's list of quotes. Both of these commands are only visible to yourself, so if you are partaking in a conversation and are looking for a specific quote, there is no need to switch to a different channel to find it. Alternatively, you can request a random quote. You can find the commands [here](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Commands:-Leyla#quotes).
 
 # Submodules: Self Assign Menus
 
-Still using reaction roles? Or even commands? It's time to stop. Leyla offers self assign menus using actual select menus. Moderators can create multiple menus, optionally select a required role to use them, and assign up to 25 roles to each of them. Members then see a name and description of the menu, and a button to open it - it will only be visible to themselves, so you can post them in any channel, no matter whether it is a chat or read-only info channel.
+Still using reaction roles? Or even commands? It's time to stop.
+
+Leyla offers self assign menus using actual select menus. Moderators can create multiple menus, optionally select a required role to use them, and assign up to 25 roles to each of them.
+
+Members then see a name and description of the menu, and a button to open it - it will only be visible to themselves, so you can post them in any channel, no matter whether it is a chat or read-only info channel.
 
 # Submodules: Stashes
 
