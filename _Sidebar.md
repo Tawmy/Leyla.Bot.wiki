@@ -1,6 +1,6 @@
 - [Home](https://github.com/Leyla-Labs/Leyla.Bot/wiki)
 - [Modules](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Modules)
-  - Leyla
+  - [Leyla](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Module:-Leyla)
   - Leyla Logs
   - [Leyla Spam](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Module:-Spam)
 - [Commands](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Commands)
