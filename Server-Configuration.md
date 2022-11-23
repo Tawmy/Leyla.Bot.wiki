@@ -14,4 +14,4 @@ All settings regarding anti-spam.
 ## [Raid](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Server-Configuration:-Raid)
 All settings regarding anti-raid.
 
-ℹ️ _This category is only visible if [Leyla Spam](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Modules#leyla) is part of your server._
+ℹ️ _This category is only visible if [Leyla Spam](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Modules#leyla-spam) is part of your server._
