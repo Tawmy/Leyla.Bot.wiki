@@ -1,7 +1,7 @@
 # Moderator Role
 Common role for all moderators. Users with this role will have control over moderation functions of the bot.
 
-⚠ _This role is required for bot operation._
+⚠ _Required for bot operation._
 
 # Verification Role
 If you have a verification system set up, you can set the verification role here. You will then be able to verify members simply by right clicking them in chat. // TODO more details
