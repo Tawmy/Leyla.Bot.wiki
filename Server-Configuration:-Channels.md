@@ -1,15 +1,10 @@
 # Mod Channel
-Leyla will post system messages and certain messages from the [Logs](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Modules#leyla-logs) module, like member join and leave messages.
+Leyla will post system messages and certain messages from the [Logs](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Modules#leyla-logs) and [Spam](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Modules#leyla-spam) modules in this channel.
 
 ⚠ _This channel is required for bot operation._
 
 # Log Channel
-Leyla Logs will post various log messages in this channel, like message deletions and edits.
-
-ℹ️ _This channel is only visible if `Leyla Logs` is part of your server._
-
-# Archive Channel
-Leyla Logs will post channel archives in this channel. Please read the documentation for the archive command _// TODO link here_ for more details.
+[Leyla Logs](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Modules#leyla-logs) will post various log messages in this channel, like message deletions and edits.
 
 ℹ️ _This channel is only visible if `Leyla Logs` is part of your server._
 
