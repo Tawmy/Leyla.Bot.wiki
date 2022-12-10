@@ -13,7 +13,7 @@ Both of these values work together to provide a threshold at which Leyla's raid 
 
 The message to send in the `Raid Channel` when a user is assigned the `Raid Role`.
 
-When new members join the server while [Raid Mode](link here) is active, they will be thrown into the [Raid Channel](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Server-Configuration:-Channels#raid-channel) using the [Raid Role](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Server-Configuration:-Roles#raid-role). Leyla can optionally mention those new members in said channel with this message. Leyla will not send a message if this option is not set.
+When new members join the server while [Raid Mode](link here) is active, they will be thrown into the [Raid Channel](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Server-Configuration:-Channels#raid-channel) using the [Raid Role](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Server-Configuration:-Roles#raid-role). Leyla can optionally mention those new members in said channel with this message. Leyla will not send a message if this option is not set. When multiple people are thrown into the [Raid Channel](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Server-Configuration:-Channels#raid-channel) because [/raid on](https://github.com/Leyla-Labs/Leyla.Bot/wiki/Commands:-Leyla-Spam#on) was run, the role will be mentioned instead to avoid multiple pings at once.
 
 # Lockdown Duration
 
